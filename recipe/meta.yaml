@@ -3,7 +3,7 @@
 
 package:
   name: r-contentanalysis
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ae513ce6afb0d13dee854e520fcde796da089ab4fa9d013bf43e1a4f8df72bd7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
